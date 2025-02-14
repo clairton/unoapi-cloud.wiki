@@ -8,7 +8,7 @@
 </div>
 <h1 align="center">Unoapi Cloud</h1>
 
-![Unoapi_logo|width=1000](https://github.com/user-attachments/assets/05cbe5ab-c638-4613-a817-c9d9ce3f4b34)
+![Unoapi_logo](https://github.com/user-attachments/assets/05cbe5ab-c638-4613-a817-c9d9ce3f4b34)
 
 An implementation of Baileys(`https://github.com/WhiskeySockets/Baileys`) as
 RESTful API service with multi device support with a Whatsapp Cloud API format

@@ -6,7 +6,6 @@
 [![Support](https://img.shields.io/badge/Buy%20me-coffe-orange)](https://www.buymeacoffee.com/clairton)
 
 </div>
-<h1 align="center">Unoapi Cloud</h1>
 
 ![Unoapi_logo](https://github.com/user-attachments/assets/05cbe5ab-c638-4613-a817-c9d9ce3f4b34)
 
